@@ -58,6 +58,7 @@ exiftool -r /path/to/folder
 
 - ```-GPSLatitude -GPSLongitude: Extract GPS data```
 
+<img width="1262" height="500" alt="image" src="https://github.com/user-attachments/assets/d9fec5a6-2fe6-48f1-94eb-da8405fc9d18" />
 
 
 ### install log2timeline
@@ -72,6 +73,7 @@ sudo apt install steghide -y
 ```
 steghide embed -cf /home/kali/Downloads/wallpaper.jpg -ef /home/kali/Downloads/secret.txt
 ```
+<img width="1262" height="126" alt="image" src="https://github.com/user-attachments/assets/28878fec-6f1f-434f-8fc6-e4106a0ed94d" />
 
 
 - **Extract hidden data:**
@@ -79,6 +81,7 @@ steghide embed -cf /home/kali/Downloads/wallpaper.jpg -ef /home/kali/Downloads/s
 steghide extract -sf hidden.jpg
 
 ```
+<img width="1261" height="97" alt="image" src="https://github.com/user-attachments/assets/414d44b5-0761-4c79-bd81-49424283ebe7" />
 
 
 ### Using binwalk – for file analysis
@@ -89,7 +92,7 @@ binwalk suspicious.jpg
 ```bash
 binwalk /home/kali/Downloads/wallpaper.jpg
 ```
-
+<img width="1275" height="146" alt="image" src="https://github.com/user-attachments/assets/f5abfadc-2375-4cf0-8ba8-d1fd6c169d61" />
 
 ## RESULT:
 Metadata was successfully extracted, timeline analysis was completed, and hidden data was identified using steganography tools.
